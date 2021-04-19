@@ -26,7 +26,8 @@ Possibilité de rajouter : une solution de notation, dépôt de travaux...
 ## Activités Pédagogiques
 - les activités pédagogiques sont faites d'un cours et d'exercices.
     - Les cours sont des fichiers que les professeurs mettent en ligne. Les étudiant doivent pourvoir les télécharger et les lires.
-    -Les exercices sont des fichiers que les professeurs mettent en ligne. Ils devront aussi accéder au travail réalisé par les étudiants sur ces exercices. Les étudiants doivent eux pouvoir accéder aux exercices et pouvoir déposer leur travail.
+    - Les exercices sont des fichiers que les professeurs mettent en ligne. Ils devront aussi accéder au travail réalisé par les étudiants sur ces 
+    exercices. Les étudiants doivent eux pouvoir accéder aux exercices et pouvoir déposer leur travail.
 
 ## Rôles d'utilisateurs 
 
