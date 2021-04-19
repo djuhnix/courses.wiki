@@ -29,14 +29,20 @@ Possibilité de rajouter : une solution de notation, dépôt de travaux...
 
 - Administrateurs : gère les autres utilisateurs, notamment la validation de l'insciption des enseignants et des élèves.
 - Enseignants : 
-    - Poste des cours
-    - ...
+    - poste des activités( cours + exercice)
+    - accède au travail des étudiants
+    - note le travail des étudiants 
 - Etudiants : 
-   - Peut voir les cours
+    - Peut voir les cours
+    - Peut voir les activités
+    - Peut déposer leur travail pour les activités
+    - Peut voir leurs notes
 
 ## Backoffice
 
-Un panel d'administration pour permettre à l'administrateur de gérer les données enregistrer et réaliser des actions CRUD (create, read, update, delete) sur elles.
+Un panel d'administration pour permettre à l'administrateur de gérer les données enregistrées et réaliser des actions CRUD (create, read, update, delete) sur elles.
+
+Accepter ou refuser les inscriptions des utilisateurs.
 
 # Architecture (Client/Serveur)
 
