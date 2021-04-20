@@ -55,6 +55,7 @@ Accepter ou refuser les inscriptions des utilisateurs.
     - Peut voir les activités
     - Peut déposer leur travail pour les activités
     - Peut voir leurs notes
+
 ## Backoffice
 
 Un panel d'administration pour permettre à l'administrateur de gérer les données enregistrer et réaliser des actions CRUD (create, read, update, delete) sur elles.
@@ -73,7 +74,7 @@ Les échanges de données entre le serveur et le clients se feront en JSON avec 
 
 ## Serveur
 
-- Accepte les requête des clients sur un port données en sur un protocole données (TCP)
+- Accepte les requête des clients sur un port données et sur un protocole données (TCP)
 - Gestion de sessions
    - Autorisation d'un client avec des identifiants
 - Connexion à la BD
@@ -96,12 +97,15 @@ On considère le client comme la "partie front" de l'application
 ### Nécessite
 
 - Gestion des requêtes vers le serveurs
-- Connexion (login et mdp)
+- Connexion avec identifiants
 - Affichage des données en CLI et GUI selon la situation
-- sérialisation et desérialisation des données
+- Sérialisation et dé-sérialisation des données
 
-# Techonologies utilisé
+# Technologies utilisées
 
+- Le serveur et le client seront développés en Java, avec Gradle comme outils de gestion de builds et de versions des applications.
+- Le client en particulier, ou plutôt l'interface graphique du client sera fait avec du JavaFX.
+- Une orientation vers SQLite comme choix de SGBDR pour la base de données .
 
 
 
