@@ -1,5 +1,9 @@
 # Webographie
 
+## Java Socket
+
+* [Sample Code Illustrating a Secure Socket Connection Between a Client and a Server](https://docs.oracle.com/javase/10/security/sample-code-illustrating-secure-socket-connection-client-and-server.htm#JSSEC-GUID-A4D59ABB-62AF-4FC0-900E-A795FDC84E41)
+
 ## ORM & SGBDR
 
 * [SQLite Java](https://www.sqlitetutorial.net/sqlite-java/)
