@@ -30,10 +30,6 @@ Possibilité de rajouter : une solution de notation, dépôt de travaux...
     exercices. Les étudiants doivent eux pouvoir accéder aux exercices et pouvoir déposer leur travail.
 
 -Les activités pédagogiques sont rattachées à un cours. Il peut y avoir plusieurs activités par cours.:
-## Rôles d'utilisateurs 
-
-- Administrateurs : gère les autres utilisateurs, notamment la validation de l'inscription des enseignants et des élèves.
-
 
 ## Backoffice
 
