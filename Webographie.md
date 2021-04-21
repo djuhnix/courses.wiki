@@ -6,6 +6,7 @@
 
 ## ORM & SGBDR
 
+* [Embedded databases in java](https://www.developer.com/database/working-with-embedded-databases-in-java/)
 * [SQLite Java](https://www.sqlitetutorial.net/sqlite-java/)
 * [Hibernate Official Site](https://hibernate.org/)
 * [Quick Start Hibernate (jmdoudoux.fr)](https://www.jmdoudoux.fr/java/dej/chap-hibernate.htm)
