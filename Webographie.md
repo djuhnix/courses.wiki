@@ -8,6 +8,7 @@
 
 ## ORM & SGBDR
 
+* [JPA (Java Persistence API)](https://www.jmdoudoux.fr/java/dej/chap-jpa.htm)
 * [Embedded databases in java](https://www.developer.com/database/working-with-embedded-databases-in-java/)
 * [Running and Using HyperSQL](http://hsqldb.org/doc/2.0/guide/running-chapt.html)
 * [Quick Start Hibernate (jmdoudoux.fr)](https://www.jmdoudoux.fr/java/dej/chap-hibernate.htm)
