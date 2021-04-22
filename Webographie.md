@@ -1,6 +1,7 @@
 ## Gradle
 
 * [ Gradle tasks to manage HSQL database ](https://gist.github.com/Alcereo/89710b738ef66774bed81af238283ea0)
+* [Gradle application plugin](https://docs.gradle.org/current/userguide/application_plugin.html#application_plugin)
 
 ## Java Socket
 
@@ -8,9 +9,11 @@
 
 ## ORM & SGBDR
 
+* [Introduction to JPA](https://www.infoworld.com/article/3379043/what-is-jpa-introduction-to-the-java-persistence-api.html)
 * [JPA (Java Persistence API)](https://www.jmdoudoux.fr/java/dej/chap-jpa.htm)
 * [Embedded databases in java](https://www.developer.com/database/working-with-embedded-databases-in-java/)
 * [Running and Using HyperSQL](http://hsqldb.org/doc/2.0/guide/running-chapt.html)
+* [HSQL Deployment](http://hsqldb.org/doc/2.0/guide/deployment-chapt.html)
 * [Quick Start Hibernate (jmdoudoux.fr)](https://www.jmdoudoux.fr/java/dej/chap-hibernate.htm)
 * [JDBC API](https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/)
 * [Cours Java EE ORM](https://gayerie.dev/epsi-b3-orm/javaee_orm/intro.html)
