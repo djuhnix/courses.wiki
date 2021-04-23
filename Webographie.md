@@ -16,7 +16,7 @@
 * [HSQL Deployment](http://hsqldb.org/doc/2.0/guide/deployment-chapt.html)
 * [Quick Start Hibernate (jmdoudoux.fr)](https://www.jmdoudoux.fr/java/dej/chap-hibernate.htm)
 * [JDBC API](https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/)
-* [Cours Java EE ORM](https://gayerie.dev/epsi-b3-orm/javaee_orm/intro.html)
+* [Lombok](https://objectcomputing.com/resources/publications/sett/january-2010-reducing-boilerplate-code-with-project-lombok)
 
 ## Interface Graphique
 
