@@ -28,7 +28,11 @@ Cela nous évite d'avoir un serveur dédié à la base de données et les contra
 
 ## ORM
 
+Utilisation d'une implémention de JPA (Java Persistence API), EclipseLink, avec le pattern DAO (Data Access Object).
 
+> Le modèle DAO propose de regrouper les accès aux données persistantes dans des classes à part, plutôt que de les disperser. Il s'agit surtout de ne pas écrire ces accès dans les classes "métier", qui ne seront modifiées que si les règles de gestion métier changent.
+
+Cette architecture minimaliste d'un ORM permet d'avoir un code assez propre et organiser tout en restant solide sur le plan applicatif.
 
 ## Modélisation
 
