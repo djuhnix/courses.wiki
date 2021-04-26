@@ -10,6 +10,7 @@
 ## Librairies
 
 * [Jackson JSON API](https://www.journaldev.com/2324/jackson-json-java-parser-api-example-tutorial)
+* [EclipseLink JPA](https://www.eclipse.org/eclipselink/)
 
 ## ORM & SGBDR
 
