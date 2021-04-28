@@ -29,3 +29,4 @@
 
 * [JavaFX Official](https://openjfx.io/)
 * [JavaFX pour débutant](https://devstory.net/10623/tutoriel-javafx-pour-debutant)
+* [JavaFX Login Template](https://gist.github.com/jewelsea/4631319)
