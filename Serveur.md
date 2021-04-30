@@ -28,7 +28,7 @@ Cela nous évite d'avoir un serveur dédié à la base de données et les contra
 
 ## ORM
 
-Utilisation d'une implémention de JPA (Java Persistence API), EclipseLink, avec le pattern DAO (Data Access Object).
+Utilisation d'une implémention de JPA (Java Persistence API), _EclipseLink_, avec le pattern DAO (Data Access Object).
 
 > Le modèle DAO propose de regrouper les accès aux données persistantes dans des classes à part, plutôt que de les disperser. Il s'agit surtout de ne pas écrire ces accès dans les classes "métier", qui ne seront modifiées que si les règles de gestion métier changent.
 
@@ -38,9 +38,34 @@ Cette architecture minimaliste d'un ORM permet d'avoir un code assez propre et o
 
 ...
 
-# Niveau entité
+# Controleur
 
+## Architecture
 
+Le serveur agit comme un contrôleur et redirige chaque requête reçu à la classe correspondante au moment de la création d'un nouveau thread.
 
+```java
+//ServiceThread.java
+private void registerControllers() {
+        for (DataTypeEnum value : DataTypeEnum.values()) {
+            switch (value) {
+                case USER -> this.controllers.put(value, new UserController());
+                case STUDENT -> this.controllers.put(value, new StudentController());
+                case TEACHER -> this.controllers.put(value, new TeacherController());
+                case EXERCISE -> this.controllers.put(value, new ExerciseController());
+                //others controllers
+                default -> this.controllers.put(value, null);
+            }
+        }
+    }
+```
 
+Et chaque contrôleur, exécute les actions demandé par le client grâce aux DAOs qui font le lien avec la base de données.
 
+## Authentification
+
+Le premier lancement de l'application client initie la connexion et la première requête doit contenir les informations d'identifications (email et mot de passe).
+
+Le mot de passe est hashé en SHA-512 avec un salt par utilisateur codé en Base64 à l'inscription.
+
+Ce processus est géré par [Apache Shiro](https://shiro.apache.org/), la librairie a été intégré à l'architecture avec un singleton que nous gérons en interne.
